@@ -58,7 +58,7 @@ Packages can be installed with dpkg:
 
 The easiest way to get source files of HFST libraries and tools is to download them as tarballs from the [Github download page](https://github.com/hfst/hfst-ospell/releases).
 
-If you want to use our [Github repository](https://github.com/hfst-ospell) instead, you can [clone](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) it.
+If you want to use our [Github repository](https://github.com/hfst/hfst-ospell) instead, you can [clone](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) it.
 
 For information on installation, see hfst-ospell [README](https://github.com/hfst/hfst-ospell).
 
