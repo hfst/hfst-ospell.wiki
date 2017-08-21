@@ -48,4 +48,4 @@ You can continue by installing [enchant](http://www.abisource.com/projects/encha
 
 For problematic huge software behemoths like [firefox (spell checker extension)](https://addons.mozilla.org/fi/firefox/addon/finnish-spellchecker/) or [libreoffice (spell checker extension; 64-bit version only](http://sourceforge.net/projects/hfst/files/spell-transducers/voikko-international-linux-x86_64-dynamic.oxt/download) (open the extension file with LibreOffice) you need to fetch those specific extensions.
 
-To go about building one such a spelling-checker dictionary for your language, please refer to [[tutorial on FST spell-checker building in FSMNLP 2012 Donostia|HfstSpellCheckerBuildingTutorialFsmnlp2012]] or study the finite-state morphology and language resource repository by [Divvun/UiT](http://divvun.no).
+To go about building one such a spelling-checker dictionary for your language, please refer to [[tutorial on FST spell-checker building in FSMNLP 2012 Donostia|SpellCheckerBuildingTutorialFsmnlp2012]] or study the finite-state morphology and language resource repository by [Divvun/UiT](http://divvun.no).
