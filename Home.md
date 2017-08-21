@@ -51,7 +51,7 @@ HFST spell transducers can currently be fetched [here](http://sourceforge.net/pr
 
 ## Obtaining the program
 
-`hfst-ospell` can be downloaded from Apertium as [debian](http://apertium.projectjj.com/apt/nightly/pool/main/h/hfst-ospell/), for [windows](http://apertium.projectjj.com/win32/nightly/) or for [mac osx](http://apertium.projectjj.com/osx/nightly/).
+See [[Download-And-Install]].
 
 ## Copyright
 
