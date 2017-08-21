@@ -63,5 +63,5 @@ Report bugs to hfst-bugs@helsinki.fi or directly to our bug tracker at:
 
 ## See also
 
-Further info on HFST-based spell-checkers [[here|HfstUseAsSpellChecker]].
+Further info on HFST-based spell-checkers [[here|UseAsSpellChecker]].
 
