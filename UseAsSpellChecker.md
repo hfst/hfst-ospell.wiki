@@ -1,6 +1,17 @@
 # Using HFST as spell checker
 
-TODO: document how to install hfst-ospell and libvoikko...
+First, [[install|Download-And-Install]] hfst-ospell. Then install libvoikko:
+fetch the newest release [here](https://sourceforge.net/projects/voikko/files/libvoikko/) and
+
+ <nowiki>
+    
+    $ tar zxvf libvoikko-V.V.tar.gz  #  V.V is the version number
+    $ ./configure --enable-hfst
+    $ make
+    $ sudo make install
+    $ sudo ldconfig   # this is necessarily not needed
+    
+<nowiki>
 
 Now we can just go about adding the spellers to right directories. For example we can use [Finnish speller](https://sourceforge.net/projects/hfst/files/spell-transducers/) based on omorfi downloadable from hfst repo:
 
