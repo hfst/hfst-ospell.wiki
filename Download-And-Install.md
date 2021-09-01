@@ -16,43 +16,21 @@ Extract either file hfst-ospell-latest.7z or hfst-ospell-latest.zip and go to fo
 
 ## Installing hfst-ospell to Linux
 
-The latest stable debian packages are distributed as part of Apertium on their [web pages](http://apertium.projectjj.com/apt/nightly/pool/main/h/hfst-ospell/).
-There are three kinds of packages (examples given for version 0.4.5):
+The latest stable Debian packages for HFST library, command line tools as well as python interface are distributed as part of Apertium on their [web pages](http://apertium.projectjj.com/apt/nightly/pool/main/h/hfst-ospell/). If your system doesn't support Debian, you probably need to compile from [[source|Download-And-Install#installing-hfst-from-source]].
 
-| *name* | *description* | *dependencies on other hfst packages* |
-| ------ | ------------- | ------------------------------------- |
-| hfst-ospell | hfst-ospell command line tools and their man pages | libhfstospell |
-| hfst-ospell-dev | header files of hfstospell library | libhfstospell |
-| libhfstospell | the hfst library | none |
+Use the script [install-nightly.sh](https://apertium.projectjj.com/apt/install-nightly.sh) to set up the repositories as sources so that apt-get knows about them:
 
-The package naming convention is `{PACKAGE}_{RELEASE}~{REVISION}-{DEBIAN_VERSION}_{ARCHITECTURE}.deb`
+    wget https://apertium.projectjj.com/apt/install-nightly.sh
+    chmod ug+x install-nightly.sh
+    sudo ./install-nightly.sh
 
+Then install hfst-ospell:
 
-For example, the package `hfst-ospell_0.4.5~r344-0ubuntu1~trusty1_amd64.deb`
-is an hfst-ospell package, 0.4.5 which corresponds to revision 344 (revision numbers are based on git repository being accessed via svn), for Debian version 0ubuntu1~trusty1 for a 64-bit operating system.
+    sudo apt-get install hfst-ospell
 
-The command `lsb_release -a` helps you to find the right package. It will e.g. print something like
+Check if the installation succeedeed:
 
-    `No LSB modules are available.`
-    `Distributor ID: Ubuntu`
-    `Description:    Ubuntu 16.04.2 LTS`
-    `Release:        16.04`
-    `Codename:       xenial`
-
-In the example case, the line Codename shows that the right package is of form `*~xenial*.deb`.
-
-The command `file /usr/bin/file` is one way to check whether your system is 64-bit or 32-bit. It will print something like:
-
-`/usr/bin/file: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked ...`
-
-In the above case, a package ending in amd64 is the right choice.
-
-Packages can be installed with dpkg:
-
-
-    `dpkg --install libhfstospell***.deb`
-    `dpkg --install hfst-ospell-dev***.deb`
-    `dpkg --install hfst-ospell***.deb`
+    hfst-ospell --help
 
 ## Installing hfst-ospell from source
 
